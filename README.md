@@ -1,1 +1,0 @@
-# Palestine-flag
